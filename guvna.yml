@@ -1,0 +1,10 @@
+protected: []
+
+reviewers:
+  - boilerpot
+
+auto_merge:
+  enabled: true
+  max_risk: low
+  require_ci: true
+  merge_method: squash
